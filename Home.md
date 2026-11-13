@@ -41,6 +41,7 @@
 | [**Molten**](Molten) | Melts any sound into something warm and fat (HEAT, DRIP, WOBBLE). |
 | [**Swarm**](Swarm) | A granular organism: the sound becomes a living cloud of grains. |
 | [**Vortex**](Vortex) | The sound rises (or falls) forever: an endless Shepard spiral. |
+| [**Poly Board**](Poly-Board) | A pedalboard for your synth: drive, compressor, filter, phaser, chorus, delay, reverb - in any order. Also a program. |
 
 ## Apps
 
