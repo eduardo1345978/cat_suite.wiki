@@ -24,7 +24,6 @@
 - [Glitch-Cat](Glitch-Cat)
 - [Hum-Cat](Hum-Cat)
 - [Life-Cat](Life-Cat)
-- [Meow-Cat](Meow-Cat)
 - [Micro-Cat](Micro-Cat)
 - [Molten](Molten)
 - [Muse-Cat](Muse-Cat)

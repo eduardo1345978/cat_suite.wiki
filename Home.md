@@ -31,7 +31,6 @@
 | [**Muse-Cat**](Muse-Cat) | Writes whole songs (or endless music) and plays them. |
 | [**Glitch-Cat**](Glitch-Cat) | Every note falls apart into a swarm of glitching bugs. |
 | [**Negative**](Negative) | A photo you can hear: photo to spectrogram to sound. |
-| [**Meow-Cat**](Meow-Cat) | Every note is a cat: meows, a cat choir, purring and hissing. |
 
 ### Effects
 
