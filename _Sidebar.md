@@ -20,6 +20,7 @@
 - [Chord-Cat](Chord-Cat)
 - [Drum-Cat](Drum-Cat)
 - [Echo-Cat](Echo-Cat)
+- [Gate-Cat](Gate-Cat)
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
 - [Hum-Cat](Hum-Cat)

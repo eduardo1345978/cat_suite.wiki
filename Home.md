@@ -6,15 +6,17 @@
 
 ## Plug-ins
 
+⭐ = recommended: the best ones to start with.
+
 ### MIDI Cats (they write notes)
 
 | | |
 |---|---|
-| [**Chord-Cat**](Chord-Cat) | One-finger chord progressions: 16 pads, voice leading, strum, a progression generator. |
-| [**Patt-Cat**](Patt-Cat) | A 4-layer step sequencer for held chords, plus bouncing notes. |
+| [**Chord-Cat**](Chord-Cat) ⭐ | One-finger chord progressions: 16 pads, voice leading, strum, a progression generator. |
+| [**Patt-Cat**](Patt-Cat) ⭐ | A 4-layer step sequencer for held chords, plus bouncing notes. |
 | [**Bend-Cat**](Bend-Cat) | Per-voice pitch bends over MPE: glides, shapes, LFOs, human drift. |
 | [**Drum-Cat**](Drum-Cat) | Drum patterns in 13 styles with hand-played timing and ghost notes. |
-| [**Orbit-Cat**](Orbit-Cat) | An arpeggiator where every note is a planet on an orbit. |
+| [**Orbit-Cat**](Orbit-Cat) ⭐ | An arpeggiator where every note is a planet on an orbit. |
 | [**Bass-Cat**](Bass-Cat) | Bass lines that follow your chords, in 18 styles. |
 | [**Micro-Cat**](Micro-Cat) | Microtonal tunings: 37 tunings, its own sound, MPE and MTS-ESP. |
 | [**Hum-Cat**](Hum-Cat) | Sing or hum a tune and get lead, chords, bass and drums. |
@@ -24,8 +26,8 @@
 
 | | |
 |---|---|
-| [**Sing-Cat**](Sing-Cat) | A physically modelled choir of people and cats. |
-| [**Glide-Cat**](Glide-Cat) | A poly synth whose voices glide from chord to chord. |
+| [**Sing-Cat**](Sing-Cat) ⭐ | A physically modelled choir of people and cats. |
+| [**Glide-Cat**](Glide-Cat) ⭐ | A poly synth whose voices glide from chord to chord. |
 | [**Talk-Cat**](Talk-Cat) | A vocaloid-style singer with lyrics (English, Slovak, Japanese, cat). |
 | [**Life-Cat**](Life-Cat) | A living ecosystem of animals that makes music. |
 | [**Muse-Cat**](Muse-Cat) | Writes whole songs (or endless music) and plays them. |
@@ -38,9 +40,10 @@
 |---|---|
 | [**Echo-Cat**](Echo-Cat) | Tape echo and space: ping-pong, duck, freeze, reverse. |
 | [**Molten**](Molten) | Melts any sound into something warm and fat (HEAT, DRIP, WOBBLE). |
-| [**Swarm**](Swarm) | A granular organism: the sound becomes a living cloud of grains. |
+| [**Swarm**](Swarm) ⭐ | A granular organism: the sound becomes a living cloud of grains. |
 | [**Vortex**](Vortex) | The sound rises (or falls) forever: an endless Shepard spiral. |
 | [**Poly Board**](Poly-Board) | A pedalboard for your synth: drive, compressor, filter, phaser, chorus, delay, reverb - in any order. Also a program. |
+| [**Gate-Cat**](Gate-Cat) | Chops any sound into a rhythm: 16 steps you draw, swing, a filter that opens with the steps. |
 
 ## Apps
 
