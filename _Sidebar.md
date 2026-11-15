@@ -23,6 +23,7 @@
 - [Gate-Cat](Gate-Cat)
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
+- [Halo-Cat](Halo-Cat)
 - [Hum-Cat](Hum-Cat)
 - [Life-Cat](Life-Cat)
 - [Micro-Cat](Micro-Cat)
