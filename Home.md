@@ -34,6 +34,7 @@
 | [**Glitch-Cat**](Glitch-Cat) | Every note falls apart into a swarm of glitching bugs. |
 | [**Negative**](Negative) | A photo you can hear: photo to spectrogram to sound. |
 | [**Halo-Cat**](Halo-Cat) | A singing choir with planets that ring bells: hold one key for a whole progression. |
+| [**Hero-Cat**](Hero-Cat) | A lead synth for game and anime melodies: chord lock, a waterfall arp, chaos, textures. |
 
 ### Effects
 

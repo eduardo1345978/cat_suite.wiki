@@ -24,6 +24,7 @@
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
 - [Halo-Cat](Halo-Cat)
+- [Hero-Cat](Hero-Cat)
 - [Hum-Cat](Hum-Cat)
 - [Life-Cat](Life-Cat)
 - [Micro-Cat](Micro-Cat)
