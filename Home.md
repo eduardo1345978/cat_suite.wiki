@@ -35,6 +35,7 @@
 | [**Negative**](Negative) | A photo you can hear: photo to spectrogram to sound. |
 | [**Halo-Cat**](Halo-Cat) | A singing choir with planets that ring bells: hold one key for a whole progression. |
 | [**Hero-Cat**](Hero-Cat) | A lead synth for game and anime melodies: chord lock, a waterfall arp, chaos, textures. |
+| [**Chop-Cat**](Chop-Cat) | Glitches drums in time: stutter, rolls, reverse, tape stop, scatter - live pads, a sequencer and chaos. |
 
 ### Effects
 

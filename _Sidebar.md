@@ -17,6 +17,7 @@
 
 - [Bass-Cat](Bass-Cat)
 - [Bend-Cat](Bend-Cat)
+- [Chop-Cat](Chop-Cat)
 - [Chord-Cat](Chord-Cat)
 - [Drum-Cat](Drum-Cat)
 - [Echo-Cat](Echo-Cat)
