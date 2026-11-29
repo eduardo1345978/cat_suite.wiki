@@ -36,6 +36,7 @@
 - [Orbit-Cat](Orbit-Cat)
 - [Patt-Cat](Patt-Cat)
 - [Phase-Cat](Phase-Cat)
+- [Pinball-Cat](Pinball-Cat)
 - [Poly-Board](Poly-Board)
 - [Sing-Cat](Sing-Cat)
 - [Swarm](Swarm)
