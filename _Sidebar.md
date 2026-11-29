@@ -28,6 +28,7 @@
 - [Hero-Cat](Hero-Cat)
 - [Hum-Cat](Hum-Cat)
 - [Life-Cat](Life-Cat)
+- [Master-Cat](Master-Cat)
 - [Micro-Cat](Micro-Cat)
 - [Molten](Molten)
 - [Muse-Cat](Muse-Cat)
