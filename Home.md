@@ -37,6 +37,7 @@
 | [**Hero-Cat**](Hero-Cat) | A lead synth for game and anime melodies: chord lock, a waterfall arp, chaos, textures. |
 | [**Chop-Cat**](Chop-Cat) | Glitches drums in time: stutter, rolls, reverse, tape stop, scatter - live pads, a sequencer and chaos. |
 | [**Pinball-Cat**](Pinball-Cat) | Music from a pinball table: balls hit bumpers, every bumper is a note, the flippers kick on the beat. |
+| [**Fat-Cat**](Fat-Cat) | A big fat hybrid synth like a hardware box: 11 oscillator kinds, unison, a ladder filter, a mod matrix, arp and sequencer. |
 | [**Master-Cat**](Master-Cat) | Mastering with an assistant: 3 versions, problems found, 8-band mid/side EQ, movable modules, a bubble mixer. |
 
 ### Effects

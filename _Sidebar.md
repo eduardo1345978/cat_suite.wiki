@@ -21,6 +21,7 @@
 - [Chord-Cat](Chord-Cat)
 - [Drum-Cat](Drum-Cat)
 - [Echo-Cat](Echo-Cat)
+- [Fat-Cat](Fat-Cat)
 - [Gate-Cat](Gate-Cat)
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
