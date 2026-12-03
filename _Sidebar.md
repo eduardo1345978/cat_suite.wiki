@@ -39,6 +39,7 @@
 - [Phase-Cat](Phase-Cat)
 - [Pinball-Cat](Pinball-Cat)
 - [Poly-Board](Poly-Board)
+- [Prism-Cat](Prism-Cat)
 - [Sing-Cat](Sing-Cat)
 - [Swarm](Swarm)
 - [Talk-Cat](Talk-Cat)
