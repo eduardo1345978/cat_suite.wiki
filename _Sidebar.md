@@ -19,6 +19,7 @@
 - [Bend-Cat](Bend-Cat)
 - [Chop-Cat](Chop-Cat)
 - [Chord-Cat](Chord-Cat)
+- [Drift-Cat](Drift-Cat)
 - [Drum-Cat](Drum-Cat)
 - [Echo-Cat](Echo-Cat)
 - [Fat-Cat](Fat-Cat)

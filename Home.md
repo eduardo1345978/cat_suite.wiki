@@ -41,6 +41,7 @@
 | [**Pinball-Cat**](Pinball-Cat) | Music from a pinball table: balls hit bumpers, every bumper is a note, the flippers kick on the beat. |
 | [**Fat-Cat**](Fat-Cat) | A big fat hybrid synth like a hardware box: 11 oscillator kinds, unison, ladder filter, mod matrix, 4 macros, chords, arp + sequencer with SPICE, sampler, granular, morph, SPICY, 141 presets. |
 | [**Prism-Cat**](Prism-Cat) | Strike or bow a real 3D object: physical modelling of glass, metal, wood and stone, 10 materials, the shape decides the tones. |
+| [**Drift-Cat**](Drift-Cat) | An ambient machine: loops that never repeat (Eno), a 4-oscillator drone, 12 oscillator types, smear, shimmer, tape, lo-fi and a long room. |
 | [**Master-Cat**](Master-Cat) | Mastering with an assistant: 3 versions, problems found, 8-band mid/side EQ, movable modules, a bubble mixer. |
 
 ### Effects
