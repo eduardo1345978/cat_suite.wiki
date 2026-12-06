@@ -23,6 +23,7 @@
 - [Drum-Cat](Drum-Cat)
 - [Echo-Cat](Echo-Cat)
 - [Fat-Cat](Fat-Cat)
+- [Freak-Cat](Freak-Cat)
 - [Gate-Cat](Gate-Cat)
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
