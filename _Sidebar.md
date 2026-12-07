@@ -27,6 +27,7 @@
 - [Gate-Cat](Gate-Cat)
 - [Glide-Cat](Glide-Cat)
 - [Glitch-Cat](Glitch-Cat)
+- [Grain-Cat](Grain-Cat)
 - [Halo-Cat](Halo-Cat)
 - [Hero-Cat](Hero-Cat)
 - [Hum-Cat](Hum-Cat)
